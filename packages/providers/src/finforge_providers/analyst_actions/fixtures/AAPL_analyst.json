@@ -1,0 +1,27 @@
+{
+  "symbol": "AAPL",
+  "actions": [
+    {
+      "firm": "Morgan Example",
+      "analyst_name": "J. Doe",
+      "action": "downgrade",
+      "date": "2026-06-30",
+      "new_rating": "Hold",
+      "old_rating": "Buy",
+      "new_price_target": "195",
+      "old_price_target": "230"
+    },
+    {
+      "firm": "Example Securities",
+      "action": "reiterate",
+      "date": "2026-06-28",
+      "new_rating": "Buy",
+      "new_price_target": "260"
+    },
+    {
+      "firm": "BadRow",
+      "action": "not_a_real_action",
+      "date": "2026-06-27"
+    }
+  ]
+}

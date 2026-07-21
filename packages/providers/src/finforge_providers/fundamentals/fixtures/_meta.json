@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-07-01",
+  "captured_by": "Workstream C (live-evidence bootstrap)",
+  "endpoint": "yfinance.Ticker(...).info (totalCash / sharesOutstanding / averageVolume x price / bookValue / returnOnEquity)",
+  "scrub_notes": "No PII. Public balance-sheet + liquidity figures; approximate, evidence-only.",
+  "tickers": ["MNKD"]
+}

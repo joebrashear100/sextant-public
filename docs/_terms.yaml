@@ -1,0 +1,76 @@
+# Source-of-truth glossary terms. Phase 4 FF-0136 generates docs/glossary.md from this.
+# Each term: short definition, optional cross-references.
+
+- term: Fact
+  definition: A typed, time-stamped observation from one provider. Idempotent via content_hash.
+  see_also: [content_hash, FactKind]
+
+- term: content_hash
+  definition: SHA-256 of canonical fact payload, excluding fetched_at. Primary idempotency key.
+
+- term: CrossCheck
+  definition: Two facts compared on a named metric; records agreement + delta.
+
+- term: CriterionScore
+  definition: One of 12 scores in a ScorecardRun.
+  fields: [criterion_id, criterion_name, score, confidence, evidence_fact_ids, rubric_version, rationale]
+
+- term: ScorecardRun
+  definition: A complete 12-criterion evaluation of one ticker at one moment.
+
+- term: Recommendation
+  definition: The trader composer's typed output.
+  see_also: [Provenance chain]
+
+- term: TradingStateSnapshot
+  definition: Immutable per-node view of the world (facts, positions) at a point in time.
+
+- term: Provenance chain
+  definition: rec → scorecard_run → criterion → fact → source. Walked by `finforge trace`.
+
+- term: Fixture mode
+  definition: FINFORGE_FIXTURE_MODE=1. Providers + LLM use captured fixture data instead of live calls.
+
+- term: Regime tag
+  definition: Macro-environment label (risk_on / neutral / risk_off / unknown) computed from FRED metrics.
+
+- term: Behavioral flag
+  definition: Pattern detector output (P1 advisory by default), referencing L-NNN ids in lessons-learned.
+
+- term: Wash sale
+  definition: IRS Section 1091 disallowance — loss-realizing sell within ±30 days of a same-security buy.
+
+- term: Hypothesis
+  definition: A structured, parameterized trade strategy the generator proposes (edge_source, catalyst gates, structure_features). Compiled before it can place anything.
+  see_also: [CompiledStrategy, Structure feature]
+
+- term: CompiledStrategy
+  definition: A Hypothesis compiled into a placement-ready spec that autopilot can act on.
+
+- term: Structure feature
+  definition: The unit the meta-learner scores — tags like floor_gated, insider_confirmed, catalyst:pdufa, mechanical, strategy:<name>.
+
+- term: Structure edge
+  definition: The learned posterior win-rate for a structure feature via Bayesian shrinkage. Learned, not yet verified — see FDR confirmation.
+
+- term: FDR confirmation
+  definition: Benjamini-Hochberg correction across all structures tested (FDR_ALPHA=0.10). A structure is CONFIRMED only if it survives correction.
+
+- term: Decay flag
+  definition: Marks a structure whose edge has gone stale — regime shift since inception, falling hit-rate, or stale posterior.
+
+- term: Evolution
+  definition: evolve_population breeds single-axis mutations from FDR-confirmed BASE structures; one generation per pass.
+
+- term: Shelf
+  definition: finforge view shelf — FDR-confirmed structures ranked by learned posterior, plus any real-money promotions. The payoff view.
+  see_also: [FDR confirmation, Promotion]
+
+- term: Promotion
+  definition: A promotions row recorded only when a structure clears all four promotion gates (FDR-confirmed, MC go-live gate, kill switch armed, typed confirmation phrase). Places no order.
+
+- term: Kill switch
+  definition: The autotrade enable/disable flag in the store. Never auto-armed; a human arms it explicitly.
+
+- term: Monte-Carlo go-live gate
+  definition: passes_go_live_gate — simulated EV > 0 and ruin <= 5% under a P-haircut stress test, required before a cohort is deployable.

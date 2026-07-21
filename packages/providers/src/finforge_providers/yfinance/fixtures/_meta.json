@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (POC bootstrap)",
+  "endpoint": "yfinance.Ticker(...).fast_info",
+  "scrub_notes": "No PII. Public quote data.",
+  "tickers": ["MNKD"]
+}

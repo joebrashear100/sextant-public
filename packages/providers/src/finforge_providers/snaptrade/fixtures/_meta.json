@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "snaptrade.account_information.list_user_holdings",
+  "scrub_notes": "Synthetic demo account; no real PII.",
+  "accounts": ["demo-account"],
+  "tickers": ["MNKD", "AAPL"]
+}

@@ -1,0 +1,23 @@
+{
+  "ticker": "MNKD",
+  "studies": [
+    {
+      "nct_id": "NCT04872231",
+      "indication": "Pulmonary Arterial Hypertension",
+      "phase": "Phase 3",
+      "status": "Active, not recruiting",
+      "primary_endpoint_met": null,
+      "last_update_posted": "2026-04-22T00:00:00+00:00",
+      "update_summary": "Tyvaso DPI BREEZE study — primary readout expected Q4 2026."
+    },
+    {
+      "nct_id": "NCT05021432",
+      "indication": "Idiopathic Pulmonary Fibrosis",
+      "phase": "Phase 2",
+      "status": "Recruiting",
+      "primary_endpoint_met": null,
+      "last_update_posted": "2026-03-15T00:00:00+00:00",
+      "update_summary": "TETON-2 enrollment ongoing; interim safety review passed."
+    }
+  ]
+}

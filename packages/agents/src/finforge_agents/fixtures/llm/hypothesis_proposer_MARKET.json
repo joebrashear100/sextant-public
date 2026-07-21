@@ -1,0 +1,76 @@
+{
+  "output": {
+    "proposals": [
+      {
+        "name": "Structural-floor merger arb",
+        "thesis": "Signed cash deals with a cash-per-share floor are mispriced when antitrust fear widens the spread beyond the real break risk.",
+        "edge_source": "structural_floor",
+        "catalyst_gated": true,
+        "catalyst_types": ["merger_close", "tender_offer"],
+        "min_adv_usd": 5000000.0,
+        "require_structural_floor": true,
+        "require_insider_cluster": false,
+        "require_primary_evidence": false,
+        "hold_days_min": 5,
+        "hold_days_max": 90
+      },
+      {
+        "name": "Insider-confirmed PDUFA",
+        "thesis": "Clustered insider buying ahead of a PDUFA date signals private confidence the crowd underweights.",
+        "edge_source": "insider_cluster",
+        "catalyst_gated": true,
+        "catalyst_types": ["pdufa", "fda_advcom"],
+        "min_adv_usd": 5000000.0,
+        "require_structural_floor": false,
+        "require_insider_cluster": true,
+        "require_primary_evidence": false,
+        "hold_days_min": 30,
+        "hold_days_max": 180
+      },
+      {
+        "name": "Index-inclusion forced buying",
+        "thesis": "Confirmed index adds force passive buying that front-runners can capture before the effective date.",
+        "edge_source": "institutional_tailwind",
+        "catalyst_gated": true,
+        "catalyst_types": ["index_inclusion"],
+        "min_adv_usd": 5000000.0,
+        "require_structural_floor": false,
+        "require_insider_cluster": false,
+        "require_primary_evidence": false,
+        "hold_days_min": 5,
+        "hold_days_max": 90
+      },
+      {
+        "name": "Mechanical guidance-cut reversion",
+        "thesis": "Quality compounders that gap down on a guidance cut overshoot and mean-revert over weeks.",
+        "edge_source": "technical_reversion",
+        "catalyst_gated": false,
+        "catalyst_types": [],
+        "min_adv_usd": 5000000.0,
+        "require_structural_floor": false,
+        "require_insider_cluster": false,
+        "require_primary_evidence": false,
+        "hold_days_min": 5,
+        "hold_days_max": 90
+      },
+      {
+        "name": "Elevated-IV unusual-volume equity follow",
+        "thesis": "An options-chain volume/OI spike alongside an extreme IV percentile signals informed positioning ahead of a move the underlying has not yet priced.",
+        "edge_source": "options_positioning",
+        "catalyst_gated": false,
+        "catalyst_types": [],
+        "min_adv_usd": 5000000.0,
+        "require_structural_floor": false,
+        "require_insider_cluster": false,
+        "require_primary_evidence": false,
+        "require_iv_rank_extreme": true,
+        "require_unusual_options_volume": true,
+        "hold_days_min": 5,
+        "hold_days_max": 90
+      }
+    ]
+  },
+  "input_tokens": 720,
+  "output_tokens": 260,
+  "model": "fixture"
+}

@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+.installed.cfg
+MANIFEST
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+.tox/
+.nox/
+
+# Type checking
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.memsearch/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Secrets / local
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# finforge data
+data/evidence.db
+data/evidence.db-shm
+data/evidence.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
+!data/evidence.db.snapshot.gz
+
+# Logs
+*.log
+logs/
+
+# Generated views (regenerated from DB)
+views/*.md
+!views/.gitkeep
+
+# Migrated CopilotFin data (gitignored if private)
+data/backups/
+data/migrated/
+
+# Claude transcripts
+.claude/transcripts/
+
+# strategy lab runtime data + logs
+data/lab/
+
+# nightly integrity-audit reports (generated, ADR-0032)
+data/audit-reports/

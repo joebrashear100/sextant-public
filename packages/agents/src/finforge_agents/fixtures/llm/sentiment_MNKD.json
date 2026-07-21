@@ -1,0 +1,13 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "headline": "Coverage skews mildly positive on Tyvaso DPI ahead of PDUFA; volume remains thin.",
+    "aggregate_sentiment": 0.35,
+    "confidence": 0.55,
+    "cited_fact_ids": []
+  },
+  "input_tokens": 410,
+  "output_tokens": 95,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 480
+}

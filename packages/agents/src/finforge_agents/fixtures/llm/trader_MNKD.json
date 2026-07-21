@@ -1,0 +1,14 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "decision": "buy",
+    "target_size_pct": 0.03,
+    "rationale": "Asymmetric setup: bull case rests on imminent PDUFA + clean filings cadence; bear case acknowledges binary risk but lacks a concrete negative driver. Sized small to respect the binary outcome.",
+    "invalidation_text": "Position invalidation: thesis fails if PDUFA is delayed past Jul 1 2026, an FDA CRL is issued, or price closes below 4.50.",
+    "confidence": 0.55
+  },
+  "input_tokens": 780,
+  "output_tokens": 220,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 950
+}

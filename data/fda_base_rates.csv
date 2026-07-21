@@ -1,0 +1,20 @@
+indication,phase,approval_pct,sample_size,source_year
+oncology,Phase 1,52,4500,2024
+oncology,Phase 2,28,2200,2024
+oncology,Phase 3,40,800,2024
+cardiovascular,Phase 1,63,1800,2024
+cardiovascular,Phase 2,38,950,2024
+cardiovascular,Phase 3,55,420,2024
+infectious,Phase 1,68,1200,2024
+infectious,Phase 2,42,650,2024
+infectious,Phase 3,67,300,2024
+respiratory,Phase 1,55,900,2024
+respiratory,Phase 2,32,540,2024
+respiratory,Phase 3,52,280,2024
+endocrine,Phase 1,58,720,2024
+endocrine,Phase 2,36,420,2024
+endocrine,Phase 3,58,180,2024
+PAH,Phase 3,71,55,2024
+PH-ILD,Phase 3,64,32,2024
+sNDA_label_expansion,N/A,82,400,2024
+PDUFA_first_cycle,N/A,72,3200,2024

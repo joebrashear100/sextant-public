@@ -1,0 +1,22 @@
+# Alert tier routing. Read by alerts/AlertRouter.
+# Per ADR-XXXX (to be filed in Phase 4): channel preferences per severity.
+
+severity_routing:
+  p0:
+    channels: [ntfy, pushover]   # P0 = both channels for redundancy (Phase 4)
+    title_prefix: "[P0]"
+  p1:
+    channels: [ntfy]
+    title_prefix: "[P1]"
+  p2:
+    channels: [ntfy]
+    title_prefix: ""
+
+# Optional: per-channel config overrides.
+channels:
+  ntfy:
+    base_url: https://ntfy.sh
+    topic_env: FINFORGE_NTFY_TOPIC
+    timeout_sec: 5.0
+  pushover:
+    enabled: false  # Phase 4

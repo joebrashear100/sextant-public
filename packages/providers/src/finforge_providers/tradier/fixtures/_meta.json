@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "https://api.tradier.com/v1/markets/options/chains",
+  "scrub_notes": "Synthetic IV percentile derived for POC.",
+  "tickers": ["MNKD"]
+}

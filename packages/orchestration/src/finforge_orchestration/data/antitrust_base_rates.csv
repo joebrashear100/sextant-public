@@ -1,0 +1,9 @@
+# Antitrust-clearance priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates. A signalled settlement/consent
+# decree clears with high probability; a second request lowers it; active DOJ/FTC
+# litigation-to-block lowers it sharply. Replace with measured data (FF-0072).
+posture,p_success
+ftc_settlement,0.80
+second_request,0.55
+doj_litigation,0.40
+default,0.62

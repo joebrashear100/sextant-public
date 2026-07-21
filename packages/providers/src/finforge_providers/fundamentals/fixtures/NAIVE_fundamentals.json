@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-05-15T20:00:00",
+  "period": "TTM",
+  "metrics": {
+    "cash": 100000000,
+    "shares_outstanding": 50000000,
+    "avg_dollar_volume": null,
+    "book_value_per_share": 4.10,
+    "return_on_equity": null
+  }
+}

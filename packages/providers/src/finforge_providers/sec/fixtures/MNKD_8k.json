@@ -1,0 +1,29 @@
+{
+  "ticker": "MNKD",
+  "filings": [
+    {
+      "form_type": "8-K",
+      "accession_number": "0001213900-26-000040",
+      "filed_at": "2026-05-08T16:30:00+00:00",
+      "item_codes": ["Item 8.01"],
+      "summary": "Tyvaso DPI sNDA acceptance acknowledged",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899460&type=8-K"
+    },
+    {
+      "form_type": "8-K",
+      "accession_number": "0001213900-26-000031",
+      "filed_at": "2026-04-15T08:30:00+00:00",
+      "item_codes": ["Item 2.02", "Item 9.01"],
+      "summary": "Q1 2026 earnings press release",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899460&type=8-K"
+    },
+    {
+      "form_type": "8-K",
+      "accession_number": "0001213900-26-000022",
+      "filed_at": "2026-03-12T07:00:00+00:00",
+      "item_codes": ["Item 8.01"],
+      "summary": "Tyvaso DPI sNDA submitted",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899460&type=8-K"
+    }
+  ]
+}

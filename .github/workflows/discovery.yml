@@ -1,0 +1,87 @@
+name: Autopilot discovery
+
+# Widen the catalyst funnel from the live connectors, risk-gate the deployable
+# set, and run one autopilot paper-trading cycle — then commit the brief and the
+# evidence DB back so state (kill switch, open positions, dedup) survives between
+# runs. Scheduled workflows only fire from the default branch; use the manual
+# "Run workflow" button to exercise it from a feature branch.
+#
+# SAFETY: placement still requires the kill switch to be ARMED in the DB
+# (`finforge autotrade --enable`, a one-time human action). Until armed — or if
+# the ALPACA_* secrets are absent — this degrades to dry-run and places nothing.
+# The Monte Carlo go-live gate is computed automatically each run.
+
+on:
+  # Schedule DISABLED (ADR-0014): the daily autopilot now runs via local cron on
+  # Joe's Mac (scripts/autopilot_daily.sh), which owns data/evidence.db. Running
+  # CI-cron and local-cron against the same committed DB means two writers and
+  # divergent kill-switch / open-position / dedup state. Manual dispatch remains
+  # as the break-glass path.
+  # schedule:
+  #   - cron: "45 13 * * 1-5"  # ~09:45 ET weekdays, after the open
+  workflow_dispatch:
+    inputs:
+      live_paper:
+        description: "Place on the paper account (requires ALPACA_* secrets + armed kill switch)"
+        type: boolean
+        default: true
+
+jobs:
+  autopilot:
+    name: Refresh, gate, and run one autopilot cycle
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          ref: ${{ github.ref_name }}
+
+      - uses: astral-sh/setup-uv@v3
+      - run: uv python install 3.11
+      - run: uv sync --all-packages --dev
+
+      # The LLM judge needs these live extras; they are intentionally not in the
+      # default lockfile (see docs/blocked-register.md). Install best-effort.
+      - name: Install live LLM extras (best-effort)
+        run: uv pip install anthropic instructor || echo "live LLM extras unavailable; running mechanical-only"
+
+      - name: Run one autopilot cycle
+        env:
+          FINFORGE_FIXTURE_MODE: "0"  # live connectors
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+          FINFORGE_NTFY_TOPIC: ${{ secrets.FINFORGE_NTFY_TOPIC }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: |
+          set -euo pipefail
+          # Judge only when an Anthropic key is available; else mechanical-only.
+          JUDGE=--no-judge
+          if [ -n "${ANTHROPIC_API_KEY:-}" ]; then JUDGE=--judge; fi
+          # Go live on paper only when the broker secrets exist AND the dispatch
+          # input (default true) asks for it; otherwise dry-run. The kill switch
+          # in the DB is the final gate either way.
+          MODE=--dry-run
+          WANT_LIVE="${{ github.event.inputs.live_paper != 'false' }}"
+          if [ -n "${ALPACA_API_KEY:-}" ] && [ "$WANT_LIVE" = "true" ]; then MODE=--live-paper; fi
+          echo "autopilot mode=$MODE judge=$JUDGE"
+          uv run finforge autopilot \
+            --db data/evidence.db \
+            $MODE $JUDGE \
+            --output views/candidates.md
+
+      - name: Commit the brief and DB state if changed
+        run: |
+          git config user.name "finforge-bot"
+          git config user.email "noreply@finforge.local"
+          git add -f views/candidates.md data/evidence.db 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "autopilot: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push origin "${{ github.ref_name }}" || true
+          fi

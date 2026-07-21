@@ -1,0 +1,34 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "duration_ms": 9417,
+  "duration_api_ms": 8203,
+  "num_turns": 1,
+  "result": "{\"ticker\": \"MNKD\", \"p_favorable\": 0.9, \"p_basis\": \"Phase 3 primary endpoint met; FDA approval precedent in the inhaled-insulin class.\", \"structural_floor_pct\": 0.45, \"floor_basis\": \"Cash per share vs current price from latest 10-Q.\", \"mispricing_source\": \"unrelated\", \"has_independent_precedent\": true, \"has_primary_evidence\": true, \"has_secondary_evidence\": false, \"has_institutional_tailwind\": false, \"cited_fact_ids\": [\"a3f9c2d41b0e8f67\", \"5e12ab34cd56ef78\"]}",
+  "stop_reason": null,
+  "session_id": "1f02b6a7-90cd-4f11-a3d2-6a7c58e91b04",
+  "total_cost_usd": 0.0842,
+  "usage": {
+    "input_tokens": 2411,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14230,
+    "output_tokens": 174,
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard"
+  },
+  "modelUsage": {
+    "claude-fable-5": {
+      "inputTokens": 2411,
+      "outputTokens": 174,
+      "cacheReadInputTokens": 14230,
+      "cacheCreationInputTokens": 0,
+      "costUSD": 0.0842
+    }
+  },
+  "permission_denials": [],
+  "uuid": "7c1de982-55aa-4b3f-9c07-2f6a41d0b9e3"
+}

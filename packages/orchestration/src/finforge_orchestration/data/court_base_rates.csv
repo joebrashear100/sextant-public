@@ -1,0 +1,9 @@
+# Court-ruling priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates for a favorable ruling by posture.
+# Appellate affirmance of a favorable lower ruling is more predictable than a
+# fresh district verdict or a Supreme Court grant. Replace with measured data.
+posture,p_success
+appellate,0.70
+district_ruling,0.55
+supreme_court,0.50
+default,0.55

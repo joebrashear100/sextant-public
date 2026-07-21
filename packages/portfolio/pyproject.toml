@@ -1,0 +1,16 @@
+[project]
+name = "finforge-portfolio"
+version = "0.0.0"
+description = "finforge portfolio analytics: correlation, factor exposure, ETF overlap."
+requires-python = ">=3.11"
+dependencies = [
+  "finforge-core",
+  "pydantic>=2.9.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finforge_portfolio"]

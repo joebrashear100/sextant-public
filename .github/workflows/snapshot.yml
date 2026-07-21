@@ -1,0 +1,39 @@
+name: Daily DB snapshot
+
+on:
+  schedule:
+    - cron: "30 12 * * *"  # 08:30 ET-ish, after morning brief
+  workflow_dispatch:
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: astral-sh/setup-uv@v3
+      - run: uv python install 3.11
+      - run: uv sync --all-packages --dev
+
+      - name: Generate snapshot (placeholder until DB lives in this env)
+        run: |
+          if [ -f data/evidence.db ]; then
+            uv run python scripts/snapshot_db.py --dated
+          else
+            echo "data/evidence.db not present in CI; snapshot is a no-op until DB hosting decided in Phase 4 P4-D."
+          fi
+
+      - name: Commit snapshot if changed
+        run: |
+          if [ -f data/evidence.db.snapshot.gz ]; then
+            git config user.name "finforge-bot"
+            git config user.email "noreply@finforge.local"
+            git add data/evidence.db.snapshot.gz
+            git diff --cached --quiet || git commit -m "snapshot: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push || true
+          fi

@@ -1,0 +1,10 @@
+{
+  "series_id": "GDP",
+  "title": "Gross Domestic Product (demo fixture keyed to MNKD for POC)",
+  "units": "Billions of Dollars",
+  "frequency": "Quarterly",
+  "observations": [
+    {"date": "2025-12-31T00:00:00+00:00", "realtime_start": "2026-01-30T00:00:00+00:00", "value": "29420.123", "period": "2025-Q4"},
+    {"date": "2026-03-31T00:00:00+00:00", "realtime_start": "2026-04-30T00:00:00+00:00", "value": "29612.541", "period": "2026-Q1"}
+  ]
+}

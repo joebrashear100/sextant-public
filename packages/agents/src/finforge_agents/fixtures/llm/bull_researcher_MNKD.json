@@ -1,0 +1,17 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "top_arguments": [
+      "PDUFA decision May 29 is binary upside catalyst (per fundamentals).",
+      "News flow is constructive with zero negative surprises (per news).",
+      "Sentiment trending mildly positive into the catalyst (per sentiment)."
+    ],
+    "target_upside_pct": 0.45,
+    "confidence": 0.6,
+    "cites_analyst_findings": ["fundamentals", "news", "sentiment"]
+  },
+  "input_tokens": 620,
+  "output_tokens": 180,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 720
+}

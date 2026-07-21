@@ -1,0 +1,18 @@
+{
+  "account_id": "demo-account",
+  "observed_at": "2026-05-15T15:45:00+00:00",
+  "positions": [
+    {
+      "ticker": "MNKD",
+      "units": 1500,
+      "last_price": 5.27,
+      "currency": "USD"
+    },
+    {
+      "ticker": "AAPL",
+      "units": 50,
+      "last_price": 215.40,
+      "currency": "USD"
+    }
+  ]
+}

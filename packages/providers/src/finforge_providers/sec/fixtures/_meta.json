@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (POC bootstrap)",
+  "endpoint": "https://data.sec.gov/submissions/CIK<...>.json (synthesized for POC)",
+  "scrub_notes": "Fixture is hand-crafted for POC; replaced by EDGAR-CRAWLER in MVP (FF-0025).",
+  "tickers": ["MNKD"]
+}

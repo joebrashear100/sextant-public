@@ -1,0 +1,10 @@
+{
+  "provider": "insider_transactions",
+  "source": "SEC EDGAR Form 4 ownership documents",
+  "recorded_from": {
+    "OXY_form4_000162828026045313.xml": "https://www.sec.gov/Archives/edgar/data/797468/000162828026045313/wk-form4_1782342238.xml (Richard A. Jackson, President & CEO, open-market buy code P, 2026-06-23) — used as the structural template",
+    "note": "The shipped OXY fixture is a synthesized multi-transaction Form 4 built on the real ownershipDocument structure verified from EDGAR (un-namespaced, nonDerivativeTable/nonDerivativeTransaction, transactionCoding/transactionCode). It exercises every mapped code (P/S/A/M), a skipped code (F), a nonDerivativeHolding row, and a price-less grant so the parser's branches are all covered without hitting the network."
+  },
+  "clock_note": "Tests pin the client clock to 2026-07-02 so the 180-day filing-date window is deterministic; fixture filing dates sit inside that window.",
+  "recorded_at": "2026-07-02"
+}

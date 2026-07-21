@@ -1,0 +1,14 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "trend": "sideways",
+    "momentum_score": 0.35,
+    "support_level": "5.05",
+    "resistance_level": "5.55",
+    "cited_fact_ids": []
+  },
+  "input_tokens": 320,
+  "output_tokens": 80,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 410
+}

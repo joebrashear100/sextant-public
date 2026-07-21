@@ -1,0 +1,38 @@
+{
+  "ticker": "MNKD",
+  "filers": [
+    {
+      "filer_cik": "0001067983",
+      "filer_name": "Example Capital Management LP",
+      "filed_at": "2026-05-14T00:00:00+00:00",
+      "shares_held": 2500000,
+      "value_usd": 12500000,
+      "pct_of_portfolio": 3.2,
+      "period_end": "2026-03-31",
+      "is_new_position": true,
+      "is_closed_position": false
+    },
+    {
+      "filer_cik": "0001045810",
+      "filer_name": "Steadfast Advisors Inc",
+      "filed_at": "2026-05-12T00:00:00+00:00",
+      "shares_held": 800000,
+      "value_usd": 4000000,
+      "pct_of_portfolio": 0.8,
+      "period_end": "2026-03-31",
+      "is_new_position": false,
+      "is_closed_position": false
+    },
+    {
+      "filer_cik": "0001234567",
+      "filer_name": "Horizon Quant Partners",
+      "filed_at": "2026-05-13T00:00:00+00:00",
+      "shares_held": 0,
+      "value_usd": 0,
+      "pct_of_portfolio": 0.0,
+      "period_end": "2026-03-31",
+      "is_new_position": false,
+      "is_closed_position": true
+    }
+  ]
+}

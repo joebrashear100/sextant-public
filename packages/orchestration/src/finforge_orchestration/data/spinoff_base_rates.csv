@@ -1,0 +1,9 @@
+# Spin-off completion priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates that an announced separation completes
+# as planned. A set record date / effective Form 10 is near-certain; an early
+# "exploring strategic alternatives" is far less so. Replace with measured data.
+posture,p_success
+record_date_set,0.95
+announced,0.85
+exploring,0.45
+default,0.85

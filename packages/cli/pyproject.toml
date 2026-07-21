@@ -1,0 +1,26 @@
+[project]
+name = "finforge-cli"
+version = "0.0.0"
+description = "finforge command-line interface."
+requires-python = ">=3.11"
+dependencies = [
+  "finforge-core",
+  "finforge-store",
+  "finforge-backtest",
+  "finforge-providers",
+  "finforge-scorer",
+  "finforge-agents",
+  "finforge-orchestration",
+  "finforge-views",
+  "typer>=0.13.0",
+]
+
+[project.scripts]
+finforge = "finforge_cli.__main__:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finforge_cli"]

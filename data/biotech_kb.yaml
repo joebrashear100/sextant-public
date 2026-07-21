@@ -1,0 +1,27 @@
+# Biotech knowledge base — per-ticker therapeutic / IP / enrollment context.
+# Read by Phase 3 P3-E scorer + agent prompts (FF-0101).
+# Hand-curated. Bumped version triggers prompt regen.
+
+version: 0.1.0
+
+tickers:
+  MNKD:
+    company: MannKind Corporation
+    primary_franchise: Tyvaso DPI (treprostinil)
+    moa: prostacyclin pathway agonist (treprostinil) + inhaled insulin (Afrezza)
+    target_indications:
+      - PAH (pulmonary arterial hypertension)
+      - PH-ILD (pulmonary hypertension + interstitial lung disease)
+      - diabetes (type 1 + type 2)
+    royalty_partner: United Therapeutics (UTHR)
+    royalty_economics: low-double-digit % on Tyvaso DPI net sales
+    ip_expirations:
+      Afrezza_composition: 2030-04-12
+      Tyvaso_DPI_methods: 2032-08-15
+    enrollment_active:
+      - NCT05400876
+      - NCT04632420
+    keyrisks:
+      - PDUFA outcome dependency
+      - inhaler-form competition (United's Tyvaso nebulized)
+      - reimbursement decisions on inhaled formulations

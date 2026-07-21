@@ -1,0 +1,81 @@
+# Per-provider rate limits + retry policies.
+# Read by providers/_common at startup; not enforced yet (POC defers to per-call retry).
+
+finnhub:
+  rate_limit_per_minute: 60
+  retry_attempts: 3
+  retry_initial_wait_sec: 0.5
+  retry_max_wait_sec: 4.0
+
+yfinance:
+  rate_limit_per_minute: 60
+  retry_attempts: 3
+  retry_initial_wait_sec: 0.5
+  retry_max_wait_sec: 4.0
+
+sec:
+  rate_limit_per_second: 10  # SEC EDGAR fair-use cap
+  retry_attempts: 3
+  retry_initial_wait_sec: 1.0
+  retry_max_wait_sec: 8.0
+  user_agent: "finforge research bot - contact joe@example.com"
+
+openbb:
+  rate_limit_per_minute: 30
+  retry_attempts: 3
+  retry_initial_wait_sec: 1.0
+  retry_max_wait_sec: 8.0
+
+fred:
+  rate_limit_per_minute: 120
+  retry_attempts: 3
+  retry_initial_wait_sec: 0.5
+
+ctgov:
+  rate_limit_per_second: 5
+  retry_attempts: 3
+  retry_initial_wait_sec: 1.0
+
+openfda:
+  rate_limit_per_minute: 240  # 240 requests/minute without API key
+  retry_attempts: 3
+
+snaptrade:
+  rate_limit_per_minute: 60
+  retry_attempts: 3
+
+copilot:
+  rate_limit_per_minute: 30
+  retry_attempts: 3
+
+finance_toolkit:
+  rate_limit_per_minute: 1000  # local computation
+  retry_attempts: 1
+
+tradier:
+  rate_limit_per_minute: 60
+  retry_attempts: 3
+  sandbox_mode: true
+
+fundamentals:
+  rate_limit_per_minute: 60  # yfinance .info; unofficial, fail-soft
+  retry_attempts: 3
+  retry_initial_wait_sec: 0.5
+  retry_max_wait_sec: 4.0
+
+biotech_events:
+  rate_limit_per_minute: 1000  # local CSV read; no network
+  retry_attempts: 1
+
+insider_transactions:
+  rate_limit_per_second: 10  # SEC EDGAR fair-use cap (mirrors sec)
+  retry_attempts: 3
+  retry_initial_wait_sec: 1.0
+  retry_max_wait_sec: 8.0
+  user_agent: "finforge research bot - contact joe@example.com"
+
+alpaca_quotes:
+  rate_limit_per_minute: 200  # Alpaca market-data (paid plan); ample for the evidence pull
+  retry_attempts: 3
+  retry_initial_wait_sec: 0.5
+  retry_max_wait_sec: 4.0

@@ -1,0 +1,12 @@
+# Non-FDA regulatory-decision priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates per agency. e.g. a positive EMA CHMP
+# opinion almost always precedes EC approval; FERC/NRC/FAA/MHLW outcomes vary by
+# docket. Agency is classified from the catalyst notes. Replace with measured
+# data (FF-0072).
+posture,p_success
+ema_chmp_positive,0.90
+ferc,0.70
+nrc,0.65
+faa,0.70
+mhlw,0.72
+default,0.60

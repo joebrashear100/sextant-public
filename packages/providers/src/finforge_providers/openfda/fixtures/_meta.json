@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "https://api.fda.gov/drug/event.json",
+  "scrub_notes": "Synthetic catalyst data for POC; no PII.",
+  "tickers": ["MNKD"]
+}

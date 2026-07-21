@@ -1,0 +1,13 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "headline": "Tyvaso DPI sNDA PDUFA on 2026-05-29 is the dominant near-term catalyst; royalty stream and inhaled-insulin baseline provide downside support.",
+    "catalyst_summary": "PDUFA decision May 29, 2026 (binary) is the primary near-term catalyst. Three 8-Ks in the last 90 days indicate active disclosure cadence: sNDA submission (Mar), Q1 earnings (Apr), and sNDA acceptance acknowledgement (May).",
+    "thesis_strength": 0.78,
+    "cited_fact_ids": []
+  },
+  "input_tokens": 540,
+  "output_tokens": 180,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 720
+}

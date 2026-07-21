@@ -1,0 +1,16 @@
+[project]
+name = "finforge-core"
+version = "0.0.0"
+description = "finforge core types: Pydantic models, Protocols, shared enums."
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.9.0",
+  "structlog>=24.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finforge_core"]

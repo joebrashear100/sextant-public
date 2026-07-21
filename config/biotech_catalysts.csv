@@ -1,0 +1,35 @@
+# Curated biotech catalyst calendar (US-listed only). Read by
+# finforge_providers.biotech_events via stdlib csv.DictReader.
+# Columns: ticker,drug,catalyst_type,expected_date,notes
+# catalyst_type in {pdufa, fda_advcom, trial_readout}. expected_date is ISO YYYY-MM-DD.
+# Human-maintained; refresh manually. Sources cited per-row in notes.
+# Last reviewed: 2026-07-01. Dates flagged "verify-date" are quarter/half-year windows
+# pinned to a representative date pending an exact company-disclosed date.
+ticker,drug,catalyst_type,expected_date,notes
+VERA,Atacicept,pdufa,2026-07-07,IgA nephropathy BLA; BiopharmaWatch/RTTNews
+AZN,ENHERTU,pdufa,2026-07-07,HER2+ early breast cancer sBLA; RTTNews
+CORT,Relacorilant,pdufa,2026-07-11,platinum-resistant ovarian cancer NDA; BiopharmaWatch/RTTNews
+CELC,Gedatolisib,pdufa,2026-07-17,HR+/HER2- PIK3CA-wt advanced breast cancer; BiopharmaWatch/RTTNews
+MNKD,FUROSCIX ReadyFlow Autoinjector,pdufa,2026-07-26,edema in CHF/CKD; BiopharmaWatch (MannKind next catalyst)
+VTRS,MR-100A-01 weekly patch,pdufa,2026-07-30,low-dose estrogen contraception; BiopharmaWatch
+REPL,RP1 vusolimogene oderparepvec,pdufa,2026-08-02,advanced melanoma BLA resubmission; MarketBeat
+LNTH,MK-6240,pdufa,2026-08-13,tau PET imaging in Alzheimer's; MarketBeat
+MRK,KEYTRUDA QLEX subcutaneous,pdufa,2026-08-17,subcutaneous pembrolizumab solid tumors; MarketBeat
+SVRA,MOLBREEVI,pdufa,2026-08-22,autoimmune pulmonary alveolar proteinosis; MarketBeat
+JAZZ,Ziihera,pdufa,2026-08-25,HER2+ biliary tract cancer; MarketBeat
+GILD,BIC/LEN,pdufa,2026-08-27,HIV treatment regimen; MarketBeat
+NUVL,zidesamtinib,pdufa,2026-09-18,ROS1/ALK-selective NSCLC inhibitor; MarketBeat
+RARE,UX111,pdufa,2026-09-19,Sanfilippo syndrome type A gene therapy; MarketBeat
+IONS,Zilganersen,pdufa,2026-09-22,Alexander disease antisense; MarketBeat
+MRK,I-DXd,pdufa,2026-10-10,extensive-stage small cell lung cancer; MarketBeat
+SVRA,Molgramostim IMPALA-2,pdufa,2026-11-22,autoimmune PAP second indication; MarketBeat
+BBIO,BBP-418,pdufa,2026-11-27,limb-girdle muscular dystrophy type 2i; MarketBeat
+COGT,bezuclastinib,pdufa,2026-11-30,non-advanced systemic mastocytosis; MarketBeat
+NUVB,IBTROZI,pdufa,2027-01-04,advanced ROS1+ NSCLC; MarketBeat
+CGEM,zipalertinib,pdufa,2027-02-27,EGFR ex20ins mutation NSCLC; MarketBeat
+RVMD,Zoldonrasib,trial_readout,2026-07-04,Phase 1/2 RAS(ON) data at ESMO GI; BiopharmaWatch
+DWTX,Halneuron,trial_readout,2026-09-30,Phase 2b pain topline; verify-date Q3 2026 window; BiopharmaWatch
+SYRE,SPY072,trial_readout,2026-09-30,Phase 2 topline; verify-date Q3 2026 window; BiopharmaWatch
+ATAI,VLS-01,trial_readout,2026-12-15,Phase 2b depression topline; verify-date H2 2026 window; BioCatalysts
+RARE,GTX-102,trial_readout,2026-12-15,Phase 3 Angelman syndrome data; verify-date 2H 2026 window; BiopharmaWatch
+VTVT,CATT1,trial_readout,2026-12-15,Phase 3 topline; verify-date Q4 2026 window; company guidance

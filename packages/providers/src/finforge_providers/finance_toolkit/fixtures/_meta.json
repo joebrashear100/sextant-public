@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "financetoolkit.Toolkit.ratios.collect_liquidity_ratios + collect_solvency_ratios",
+  "scrub_notes": "Synthetic ratio data for POC.",
+  "tickers": ["MNKD"]
+}

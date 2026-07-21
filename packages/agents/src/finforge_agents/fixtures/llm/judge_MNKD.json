@@ -1,0 +1,18 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "p_favorable": 0.9,
+    "p_basis": "Phase 3 met its primary endpoint; mechanism already validated in-class.",
+    "structural_floor_pct": 0.45,
+    "floor_basis": "Cash-per-share covers ~45% of the current price.",
+    "mispricing_source": "unrelated",
+    "has_independent_precedent": true,
+    "has_primary_evidence": true,
+    "has_secondary_evidence": true,
+    "has_institutional_tailwind": true,
+    "cited_fact_ids": []
+  },
+  "input_tokens": 480,
+  "output_tokens": 110,
+  "model": "fixture"
+}

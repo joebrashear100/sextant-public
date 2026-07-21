@@ -1,0 +1,10 @@
+{
+  "ticker": "MNKD",
+  "source_filed_at": "2026-05-08T00:00:00+00:00",
+  "period": "Q1 2026",
+  "ratios": {
+    "current_ratio": 2.41,
+    "quick_ratio": 2.05,
+    "debt_to_equity": 0.62
+  }
+}

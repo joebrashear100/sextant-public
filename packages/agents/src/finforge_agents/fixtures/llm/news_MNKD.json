@@ -1,0 +1,13 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "headline": "Recent disclosure cadence centers on Tyvaso DPI sNDA progression with no negative surprises.",
+    "material_events_summary": "Three 8-Ks in the last 90 days: sNDA submission (Mar), Q1 earnings (Apr), and FDA acceptance acknowledgement (May). News flow corroborates filings; no off-cycle disclosures.",
+    "surprises_count": 0,
+    "cited_fact_ids": []
+  },
+  "input_tokens": 520,
+  "output_tokens": 140,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 610
+}

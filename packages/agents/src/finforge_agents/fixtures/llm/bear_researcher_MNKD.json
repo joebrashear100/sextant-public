@@ -1,0 +1,17 @@
+{
+  "output": {
+    "ticker": "MNKD",
+    "top_concerns": [
+      "Binary PDUFA outcome means non-trivial probability of -40%+ gap (per fundamentals).",
+      "Technical setup is sideways with low momentum — no tape confirmation (per technical).",
+      "Confidence in sentiment read is moderate; thin coverage limits signal (per sentiment)."
+    ],
+    "downside_risk_pct": 0.4,
+    "confidence": 0.55,
+    "cites_analyst_findings": ["fundamentals", "technical", "sentiment"]
+  },
+  "input_tokens": 615,
+  "output_tokens": 195,
+  "model": "claude-haiku-4-5-fixture",
+  "latency_ms": 705
+}

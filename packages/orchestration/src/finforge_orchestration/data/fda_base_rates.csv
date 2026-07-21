@@ -1,0 +1,13 @@
+phase,indication,p_success
+Phase 3,oncology,0.40
+Phase 3,cardiovascular,0.55
+Phase 3,infectious_disease,0.62
+Phase 3,neurology,0.46
+Phase 3,endocrine,0.58
+Phase 3,immunology,0.55
+Phase 3,default,0.50
+Phase 2,oncology,0.24
+Phase 2,default,0.30
+Phase 1,default,0.15
+Phase 4,default,0.85
+N/A,default,0.50

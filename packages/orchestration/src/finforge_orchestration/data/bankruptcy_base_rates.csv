@@ -1,0 +1,10 @@
+# Special-situation / post-bankruptcy-emergence priors (criterion 1 start value).
+# EDITABLE, UNVALIDATED starting estimates that a favorable emergence/value-
+# realization occurs. A confirmed plan of reorganization is high-probability; a
+# freshly distressed petition is low. Equity often zeroes — pair with the floor
+# criterion. Replace with measured data (FF-0072).
+posture,p_success
+plan_confirmed,0.85
+emergence_expected,0.60
+distressed,0.40
+default,0.50

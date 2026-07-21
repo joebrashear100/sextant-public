@@ -1,0 +1,15 @@
+# Merger / tender-offer completion priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates — informed loosely by historical
+# merger-arb completion rates (definitive deals close ~90%+; regulated/hostile
+# materially lower). Replace with measured outcomes once closed trades exist
+# (FF-0072). Posture is classified from the catalyst's notes; see
+# derivation._MERGER_RULES.
+posture,p_success
+definitive_friendly,0.92
+definitive_all_cash,0.93
+spac,0.55
+going_private,0.85
+cross_border,0.78
+regulated_industry,0.72
+hostile,0.45
+default,0.85

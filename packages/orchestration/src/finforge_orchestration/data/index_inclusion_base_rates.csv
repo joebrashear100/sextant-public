@@ -1,0 +1,9 @@
+# Index inclusion / reconstitution priors (criterion 1 starting value).
+# EDITABLE, UNVALIDATED starting estimates. A confirmed addition announcement is
+# near-certain to take effect; an "expected/eligible" candidate or a broad
+# reconstitution review is a coin-flip-ish bet. Replace with measured data.
+posture,p_success
+confirmed_addition,0.97
+expected_addition,0.60
+reconstitution,0.50
+default,0.60

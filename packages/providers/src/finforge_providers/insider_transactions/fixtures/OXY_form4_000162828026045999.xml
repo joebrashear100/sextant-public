@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<ownershipDocument>
+    <documentType>4</documentType>
+    <issuer>
+        <issuerTradingSymbol>OXY</issuerTradingSymbol>
+    <!-- deliberately malformed: unclosed tags below, ET.fromstring must raise
+         and fetch() must skip this filing fail-soft without aborting the ticker -->
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <transactionCoding>
+                <transactionCode>P</transactionCode>

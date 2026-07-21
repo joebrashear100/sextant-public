@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "copilot-mcp:net_worth_history",
+  "scrub_notes": "Synthetic household values; not real financial data.",
+  "households": ["MNKD"]
+}

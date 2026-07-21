@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "https://api.stlouisfed.org/fred/series/observations",
+  "scrub_notes": "Synthetic demo data; FRED data is public.",
+  "series": ["GDP"],
+  "tickers": ["MNKD"]
+}

@@ -1,0 +1,26 @@
+# Maps SEC filing item codes / press-release keywords to typed CatalystType values.
+# Used by providers/sec to surface catalyst-shaped 8-Ks.
+
+item_codes:
+  "Item 2.02": earnings           # Results of Operations
+  "Item 8.01": other              # Other Events (often material updates)
+  "Item 7.01": guidance           # Reg FD Disclosure
+  "Item 1.01": product_launch     # Material Definitive Agreement
+  "Item 5.02": other              # Departure of Directors / Officers
+
+press_release_keywords:
+  pdufa:
+    - PDUFA
+    - "FDA decision"
+    - "Prescription Drug User Fee"
+  trial_readout:
+    - "topline results"
+    - "primary endpoint"
+    - "interim analysis"
+  fda_advcom:
+    - "Advisory Committee"
+    - AdCom
+    - AdComm
+  ftc_decision:
+    - "FTC clearance"
+    - "Hart-Scott-Rodino"

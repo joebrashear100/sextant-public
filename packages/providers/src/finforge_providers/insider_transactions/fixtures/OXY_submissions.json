@@ -1,0 +1,23 @@
+{
+  "cik": "0000797468",
+  "name": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "tickers": ["OXY"],
+  "filings": {
+    "recent": {
+      "form": ["4", "4", "10-Q", "8-K"],
+      "accessionNumber": [
+        "0001628280-26-045313",
+        "0001628280-26-045999",
+        "0000797468-26-000050",
+        "0000797468-26-000051"
+      ],
+      "primaryDocument": [
+        "xslF345X06/wk-form4_1782342238.xml",
+        "xslF345X06/wk-form4_1782342999.xml",
+        "oxy-20260331.htm",
+        "oxy-8k.htm"
+      ],
+      "filingDate": ["2026-06-24", "2026-06-25", "2026-05-01", "2026-04-15"]
+    }
+  }
+}

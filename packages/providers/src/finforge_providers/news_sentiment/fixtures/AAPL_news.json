@@ -1,0 +1,26 @@
+{
+  "symbol": "AAPL",
+  "articles": [
+    {
+      "headline": "Apple cuts Q4 revenue guidance on weak China demand",
+      "summary": "The company lowered its outlook, citing softer iPhone sales.",
+      "url": "https://example.com/aapl-guidance-cut",
+      "publisher": "ExampleWire",
+      "published_at": "2026-06-30T13:05:00+00:00",
+      "sentiment": -0.62
+    },
+    {
+      "title": "Analysts split on Apple after services beat",
+      "body": "Services revenue offset hardware softness.",
+      "url": "https://example.com/aapl-services",
+      "source": "MarketDesk",
+      "datetime": "2026-06-29T18:20:00+00:00",
+      "sentiment": 0.15
+    },
+    {
+      "url": "https://example.com/no-headline",
+      "publisher": "Skipped",
+      "published_at": "2026-06-28T10:00:00+00:00"
+    }
+  ]
+}

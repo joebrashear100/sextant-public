@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "openbb.equity.price.quote + openbb.equity.fundamental.metrics",
+  "scrub_notes": "No PII. Public quote + ratio data.",
+  "tickers": ["MNKD"]
+}

@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-05-15",
+  "captured_by": "Sr Developer (MVP bootstrap)",
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "scrub_notes": "Public registry data; no PII.",
+  "tickers": ["MNKD"]
+}

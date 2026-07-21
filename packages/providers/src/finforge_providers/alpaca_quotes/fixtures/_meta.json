@@ -1,0 +1,14 @@
+{
+  "provider": "alpaca_quotes",
+  "source": "Alpaca market-data snapshot endpoint (GET /v2/stocks/{symbol}/snapshot?feed=iex)",
+  "captured_at": "2026-07-02",
+  "captured_by": "Workstream (quotes-to-alpaca migration)",
+  "endpoint": "https://data.alpaca.markets/v2/stocks/{symbol}/snapshot?feed=iex",
+  "recorded_from": {
+    "AAPL_snapshot.json": "Recorded from a real live IEX snapshot on 2026-07-02 (latestTrade.p=308.43, dailyBar.v=3813037). Trade timestamp latestTrade.t carries nanosecond precision, kept verbatim so the trade-day-truncation parser is exercised on a real value.",
+    "MNKD_snapshot.json": "Synthesized on the real snapshot shape (same keys as the recorded AAPL doc) with MNKD-plausible values (price 5.26, daily volume 1,480,000) to match the yfinance MNKD fixture price for cross-check parity.",
+    "NOTRADE_snapshot.json": "Synthesized unknown-symbol response (latestTrade null) to exercise the no-recent-trade fail-soft branch."
+  },
+  "scrub_notes": "No PII. Public market-data (price/volume) only; API keys never stored in fixtures.",
+  "tickers": ["AAPL", "MNKD", "NOTRADE"]
+}

@@ -1,0 +1,16 @@
+{
+  "hits": [
+    {
+      "cik": "67983",
+      "filed_at": "2026-06-15",
+      "form": "8-K",
+      "display": "MannKind Corp (CIK 0000067983)"
+    },
+    {
+      "cik": "999999999",
+      "filed_at": "2026-06-12",
+      "form": "8-K",
+      "display": "Some Private Fund LP (CIK 0999999999)"
+    }
+  ]
+}
